@@ -54,7 +54,7 @@ def generate_certificates(csv_file, template_path, output_dir):
             HTML(string=populated_html, base_url=base_url_for_template).write_pdf(pdf_filename)
             print(f"Successfully generated PDF: {pdf_filename}")
         except Exception as e:
-            print(f"Error generating PDF for {recipient_name}: {e}")
+            print(f"Error happened{recipient_name}: {e}")
 
 if __name__ == "__main__":
 
